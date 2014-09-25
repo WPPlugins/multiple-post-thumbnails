@@ -2,8 +2,8 @@
 Contributors: chrisscott, voceplatforms
 Tags: thumbnails, image, featured image
 Requires at least: 2.9.2
-Tested up to: 3.5.1
-Stable tag: 1.5
+Tested up to: 3.9.1
+Stable tag: 1.6
 
 Adds multiple post thumbnails to a post type. If you've ever wanted more than one Featured Image on a post, this plugin is for you.
 
@@ -26,7 +26,11 @@ Adds multiple post thumbnails to a post type. If you've ever wanted more than on
 
             <?php if (class_exists('MultiPostThumbnails')) : MultiPostThumbnails::the_post_thumbnail(get_post_type(), 'secondary-image'); endif; ?>
 
+For more, read the full documentation: http://voceconnect.github.io/multi-post-thumbnails/
+
 == Frequently Asked Questions ==
+
+See the full documentation for more: http://voceconnect.github.io/multi-post-thumbnails/
 
 = I'm trying to upgrade to a new versions of WordPress and get an error about `MultiPostThumbnails` =
 
@@ -100,10 +104,15 @@ Pancakes.
 == Screenshots ==
 
 1. Admin meta box showing a new thumbnail named 'Secondary Image'.
-2. Media screen showing the link to use the image as the 'Secondary Image'.
+2. Media modal showing images attached to the post and a 'Secondary Image' selected.
 3. Admin meta box with the 'Secondary Image' selected.
 
 == Changelog ==
+
+= 1.6 =
+
+* Use medial modal instead of thickbox for WordPress 3.5+ (props mparolisi).
+* Fix getting plugin directory name for il8n (props pixeltechnologies).
 
 = 1.5 =
 
