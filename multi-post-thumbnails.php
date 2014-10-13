@@ -3,7 +3,7 @@
 Plugin Name: Multiple Post Thumbnails
 Plugin URI: http://wordpress.org/extend/plugins/multiple-post-thumbnails/
 Description: Adds the ability to add multiple post thumbnails to a post type.
-Version: 1.6.1
+Version: 1.6.2
 Author: Chris Scott
 Author URI: http://voceplatforms.com/
 */
@@ -410,7 +410,7 @@ if (!class_exists('MultiPostThumbnails')) {
 				$content .= sprintf('<script>%s</script>', $modal_js);
 			}
 			
-			return $content;
+			return apply_filters( sprintf( '%s_%s_admin_post_thumbnail_html', $this->post_type, $this->id ), $content, $post_ID, $thumbnail_id );
 		}
 
 		/**
